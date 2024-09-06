@@ -1,0 +1,1 @@
+Tuesday 9/3- discussed weekly assignments (Sprint 1)

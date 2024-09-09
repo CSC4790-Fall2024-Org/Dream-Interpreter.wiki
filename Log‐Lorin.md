@@ -12,6 +12,5 @@ Week 2 Log:
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/04/24 | Met with the buddy team and gave / received feedback and started editing the Kanban board. | IC | 45 |
-| 9/06/24 | Started planning for the release 1 demo and kept editing the Kannban board. Updated the github wiki with the feedback and the chosen platform for execution.
-. | IC | 45 |
+| 9/06/24 | Started planning for the release 1 demo and kept editing the Kanban board. Updated the github wiki with the feedback and the chosen platform for execution. | IC | 45 |
 | 9/09/24 | Worked on sprint 3, divided tasks on our Kanban board to start working individually until next meeting. | OC | 45 |

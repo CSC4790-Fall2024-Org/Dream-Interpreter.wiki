@@ -2,10 +2,16 @@ Week 1 Log:
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/26/24 | Confirmed with the teammate to continue the project from CSC4700. | IC | 20 |
-| 8/28/24 | Discussed future steps of development and potentially deploying the app on app store. | IC | 30 |
-| 8/30/24 | Tested the app to ensure it was ready for further development. | IC | 30 |
+| 8/26/24 | Confirmed with the teammate to continue the project from CSC4700. | IC | 45 |
+| 8/28/24 | Discussed future steps of development and potentially deploying the app on app store. | IC | 45 |
+| 8/30/24 | Tested the app to ensure it was ready for further development. | IC | 45 |
 | 9/03/24 | Made a shared document and noted down the steps for sprint 1. | OC | 30 |
 
 Week 2 Log:
 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/04/24 | Met with the buddy team and gave / received feedback. Started editing the Kanban board| IC | 45 |
+| 9/06/24 | Started planning for the release 1 demo and kept editing the Kannban board. Updated the github wiki with the feedback and the chosen platform for execution.
+. | IC | 45 |
+| 9/09/24 | Worked on sprint 3, divided tasks on our Kanban board to start working individually until next meeting. | OC | 45 |

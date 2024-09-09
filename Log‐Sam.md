@@ -7,5 +7,7 @@ Week 1 Log
 | 9/03/24 | Made a shared document and noted down the steps for sprint 1. | OC | 30 |
 
 Week 2
-| 9/04/24  | buddy team feedback | IC | 30  |
-| 9/06/24  | planning for the release 1 demo and updating the kanban board. Updated the github wiki | IC | 30 |
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/04/24  | buddy team feedback | IC | 45 |
+| 9/06/24  | planning for the release 1 demo and updating the kanban board. Updated the github wiki | IC | 45 |

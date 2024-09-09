@@ -5,3 +5,7 @@ Week 1 Log
 | 8/28/24  | Went through ideas for further development | OC  | 30  |
 | 8/30/24  | tested app and fixed bug with outdated Gemini API key  | IC | 30 |
 | 9/03/24 | Made a shared document and noted down the steps for sprint 1. | OC | 30 |
+
+Week 2
+| 9/04/24  | buddy team feedback | IC | 30  |
+| 9/06/24  | planning for the release 1 demo and updating the kanban board. Updated the github wiki | IC | 30 |

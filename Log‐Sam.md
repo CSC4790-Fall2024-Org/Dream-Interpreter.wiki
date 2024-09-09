@@ -10,4 +10,5 @@ Week 2
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/04/24  | buddy team feedback | IC | 45 |
-| 9/06/24  | planning for the release 1 demo and updating the kanban board. Updated the github wiki | IC | 45 |
+| 9/06/24  | planning for the release 1 demo & Updated the github wiki | IC | 45 |
+| 9/09/24  | work on sprint 3, divided/planned tasks for release 1 | IC | 45 |

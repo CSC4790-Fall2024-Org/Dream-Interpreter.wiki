@@ -12,3 +12,10 @@ Week 2
 | 9/04/24  | buddy team feedback | IC | 45 |
 | 9/06/24  | planning for the release 1 demo & Updated the github wiki | IC | 45 |
 | 9/09/24  | work on sprint 3, divided/planned tasks for release 1 | IC | 45 |
+
+Week 3
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/09/24  | met on zoom for task planning| IC | 45 |
+| 9/11/24  | work on developing demo | IC | 45 |
+| 9/13/24  | work on developing demo | OC | 90|

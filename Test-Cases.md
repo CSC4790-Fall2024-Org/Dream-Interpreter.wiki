@@ -1,5 +1,5 @@
 Tests- Passing in the context of dream means delivers detailed Gemini interpretation
-| # | Test Description | P/F | P/F |
+| # | Test Description | 1: P/F | 2: P/F |
 | ------------- | ------------- |------------- | ------------- |
 | 1 | unchecked disclaimer- should create pop-up saying must check disclaimer to generate dream | P | P |
 | 2 | checked disclaimer, "bought a rock from a sand vendor" | P | P |

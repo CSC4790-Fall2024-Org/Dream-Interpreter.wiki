@@ -18,6 +18,7 @@ Week 2 Log:
 Week 3
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/09/24  | met on zoom for task planning| IC | 45 |
-| 9/11/24  | work on developing demo | IC | 45 |
-| 9/13/24  | work on developing demo | OC | 90|
+| 9/09/24  | Met on zoom for task planning| IC | 45 |
+| 9/11/24  | Worked on developing the demo, did division of tasks (met on zoom) | IC | 45 |
+| 9/13/24  | Worked on developing the demo, specifically getting the functionality to work on React native. | OC | 90|
+| 9/14/24  | Worked on the gemini and gooey functionality | OC | 60 |

@@ -1,1 +1,9 @@
-est
+Tests- Passing in the context of dream means delivers detailed Gemini interpretation
+| # | Test Description | P/F |
+| ------------- | ------------- |------------- |
+| 1 | unchecked disclaimer- should create pop-up saying must check disclaimer to generate dream | P |
+| 2 | checked disclaimer, "bought a rock from a sand vendor" | P |
+| 3 | checked disclaimer, inappropriate dream- should return error (will implement error catching later) | P |
+| 4 | checked disclaimer, "put socks on" | P |
+| 5 | checked disclaimer, "hi"- should return request for dream description | P |
+| 6 | checked disclaimer, "old person at a frog factory" | P |

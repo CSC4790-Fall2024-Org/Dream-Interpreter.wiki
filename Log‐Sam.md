@@ -19,3 +19,12 @@ Week 3
 | 9/09/24  | met on zoom for task planning| IC | 45 |
 | 9/11/24  | work on developing demo | IC | 45 |
 | 9/13/24  | work on developing demo | OC | 90|
+
+Week 4
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/16/24  | coding for demo | OC | 45 |
+| 9/17/24  | coding for demo & creating slides | OC | 80 |
+| 9/18/24  | presented demo | IC | 5 |
+| 9/18/24  | project planning for next sprint; retrospective & evaluation | IC/OC | 50 |
+| 9/20/24  | continue sprint planning | OC | 20 |

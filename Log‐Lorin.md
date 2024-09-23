@@ -22,3 +22,12 @@ Week 3
 | 9/11/24  | Worked on developing the demo, did division of tasks (met on zoom) | IC | 45 |
 | 9/13/24  | Worked on developing the demo, specifically getting the functionality to work on React native. | OC | 90|
 | 9/14/24  | Worked on the gemini and gooey functionality | OC | 60 |
+
+Week 4
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/16/24  | Coding for demo | OC | 45 |
+| 9/17/24  | Coding for demo & creating slides | OC | 80 |
+| 9/18/24  | Presented demo | IC | 5 |
+| 9/18/24  | Project planning for next sprint; retrospective & evaluation | IC/OC | 50 |
+| 9/20/24  | Continue sprint planning, working on the release 2 | OC | 20 |

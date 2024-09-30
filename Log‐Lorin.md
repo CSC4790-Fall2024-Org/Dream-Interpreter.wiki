@@ -31,3 +31,18 @@ Week 4
 | 9/18/24  | Presented demo | IC | 5 |
 | 9/18/24  | Project planning for next sprint; retrospective & evaluation | IC/OC | 50 |
 | 9/20/24  | Continue sprint planning, working on the release 2 | OC | 20 |
+
+Week 5
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24  | Worked on the gooey api fixing | IC | 45 |
+| 9/25/24  | Working on aligning the gemini and gooey setup in the abstraction layer | IC | 45 |
+| 9/27/24  | Figure out the gooey generation issue, fixed the git merging issue | IC | 45 |
+| 9/29/24  | Added the hyperlink functionality to the gooey animation generation | OC | 30 |
+
+Week 6
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/30/24  | Worked on the webview functionality in react native to show the animation within the app | IC | 45 |
+| 10/2/24  | Working  | IC | 45 |
+| 10/4/24  | Figure  | IC | 45 |

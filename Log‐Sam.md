@@ -35,11 +35,11 @@ Week 5
 | 9/23/24  | Worked on the gooey api fixing | IC | 45 |
 | 9/25/24  | Working on aligning the gemini and gooey setup in the abstraction layer | IC | 45 |
 | 9/27/24  | Figure out the gooey generation issue, fixed the git merging issue | IC | 45 |
-| 9/29/24  | testing Gooey functionality and considering alternative AIs | OC | 30 |
+| 9/29/24  | finalize gooey fixes | OC | 30 |
 
 Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/30/24  | Worked on the webview functionality in react native to show the animation within the app | IC | 45 |
+| 9/30/24  | test Gooey and consider alternative AI tools | IC | 45 |
 | 10/2/24  | Working  | IC | 45 |
 | 10/4/24  | Working | IC | 45 |

@@ -14,4 +14,4 @@ Gooey Tests (limited to avoid running over animation limit)- pass = created good
 | 1 | unchecked disclaimer- should create pop-up saying must check disclaimer to generate dream | P |
 | 2 | checked disclaimer, "wizard" | P |
 | 3 | checked disclaimer, "zebra" | P |
-| 4 | checked disclaimer, "gory"- should fail to generate, | F (generated) |
+| 4 | checked disclaimer, "gory"- should fail to generate | F (generated) |

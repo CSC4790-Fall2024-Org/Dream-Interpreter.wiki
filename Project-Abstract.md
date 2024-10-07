@@ -4,3 +4,5 @@ Secondly, we want to ensure that the visual and textual interpretation AI source
 Lastly, our goal is to deploy this into the app store as a successful, durable, and reliable app!!
 After the feedback we received from our buddy team, we are even more excited to execute our idea, they loved it! \
 One thing to note down is we decided on the platform we are going to work on: React Native. It is compatible with both IOS and Android so it is ideal for a cross platform app.
+
+Reviewed 10/6/2024

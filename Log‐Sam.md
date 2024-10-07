@@ -41,5 +41,6 @@ Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/30/24  | test Gooey and consider alternative AI tools | IC | 45 |
-| 10/2/24  | Working  | IC | 45 |
-| 10/4/24  | Working | IC | 45 |
+| 10/2/24  | Work on app UI  | IC | 45 |
+| 10/4/24  | Work on app UI | IC&OC | 90 |
+| 10/6/24  | Finalize UI, create release 2 artifacts | OC | 90 |

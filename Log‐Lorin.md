@@ -44,5 +44,8 @@ Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/30/24  | Worked on the webview functionality in react native to show the animation within the app | IC | 45 |
-| 10/2/24  | Working  | IC | 45 |
-| 10/4/24  | Figure  | IC | 45 |
+| 10/2/24  | Worked on the kanban board and the functionality.  | IC | 45 |
+| 10/4/24  | Started working on the page view. | IC | 45 |
+| 10/7/24  | Completed the page navigation functionality and the Readme. | OC | 240 |
+
+

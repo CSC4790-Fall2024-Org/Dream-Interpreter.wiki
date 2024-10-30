@@ -44,3 +44,10 @@ Week 6
 | 10/2/24  | Work on app UI  | IC | 45 |
 | 10/4/24  | Work on app UI | IC&OC | 90 |
 | 10/6/24  | Finalize UI, create release 2 artifacts | OC | 90 |
+
+Week 8
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Research database/login backends | IC | 45 |
+| 10/23/24  | continue research, ER diagramming  | IC | 45 |
+| 10/25/24  | Select & begin supabase work | IC&OC | 90 |

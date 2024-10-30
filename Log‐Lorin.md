@@ -48,4 +48,11 @@ Week 6
 | 10/4/24  | Started working on the page view. | IC | 45 |
 | 10/7/24  | Completed the page navigation functionality and the Readme. | OC | 240 |
 
+Week 8
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Research database/login backends | IC | 45 |
+| 10/23/24  | Continue research, ER diagramming, testing watermelonDb  | IC | 45 |
+| 10/25/24  | Change to supabase db and begin supabase integration | IC&OC | 90 |
+
 

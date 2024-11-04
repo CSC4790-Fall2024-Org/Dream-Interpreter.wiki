@@ -51,3 +51,11 @@ Week 8
 | 10/21/24  | Research database/login backends | IC | 45 |
 | 10/23/24  | continue research, ER diagramming  | IC | 45 |
 | 10/25/24  | Select & begin supabase work | IC&OC | 90 |
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | continue supabase work | IC/OC | 90 |
+| 10/29/24  | continue supabase work | OC | 45 |
+| 10/30/24  | continue supabase work  | IC | 45 |
+| 11/1/24  | debugging gemini error | IC | 45 |

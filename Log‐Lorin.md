@@ -55,4 +55,12 @@ Week 8
 | 10/23/24  | Continue research, ER diagramming, testing watermelonDb  | IC | 45 |
 | 10/25/24  | Change to supabase db and begin supabase integration | IC&OC | 90 |
 
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | Continue implementing supabase work | IC/OC | 90 |
+| 10/29/24  | Continue implementing supabase work | OC | 45 |
+| 10/30/24  | Fixing the authentification on supabase work  | IC | 45 |
+| 11/1/24  | Debugging gemini error | IC | 45 |
+
 

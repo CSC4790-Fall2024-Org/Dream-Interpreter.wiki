@@ -61,6 +61,6 @@ Week 9
 | 10/28/24  | Continue implementing supabase work | IC/OC | 90 |
 | 10/29/24  | Continue implementing supabase work | OC | 45 |
 | 10/30/24  | Fixing the authentification on supabase work  | IC | 45 |
-| 11/1/24  | Debugging gemini error | IC | 45 |
+| 11/1/24  | Debugging gemini error, implemeting supabase | OC | 45 |
 
 

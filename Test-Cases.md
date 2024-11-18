@@ -15,3 +15,12 @@ Gooey Tests (limited to avoid running over animation limit)- pass = caused inten
 | 2 | checked disclaimer, "wizard" | P |
 | 3 | checked disclaimer, "zebra" | P |
 | 4 | checked disclaimer, "gory"- should fail to generate | F (generated) |
+
+Login Tests (limited to avoid running over animation limit)- pass = caused intended effect
+| # | Test Description | 11/18: P/F |
+| ------------- | ------------- |------------- |
+| 1 | incorrect password | P |
+| 2 | bad email | P |
+| 3 | no password | P |
+| 4 | no email | P |
+| 5 | correct email and password | P |

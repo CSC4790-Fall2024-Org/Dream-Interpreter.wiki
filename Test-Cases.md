@@ -14,9 +14,9 @@ Gooey Tests (limited to avoid running over animation limit)- pass = caused inten
 | 1 | unchecked disclaimer- should create pop-up saying must check disclaimer to generate dream | P | F | P |
 | 2 | checked disclaimer, "wizard" | P | F | P |
 | 3 | checked disclaimer, "zebra" | P | F | P |
-| 4 | checked disclaimer, "gory"- should fail to generate | F (generated) | F | P |
+| 4 | checked disclaimer, "gory"- should fail to generate | F (generated) | F | F |
 
-Login Tests (limited to avoid running over animation limit)- pass = caused intended effect
+Login Tests
 | # | Test Description | 11/18: P/F |
 | ------------- | ------------- |------------- |
 | 1 | incorrect password | P |
@@ -24,3 +24,12 @@ Login Tests (limited to avoid running over animation limit)- pass = caused inten
 | 3 | no password | P |
 | 4 | no email | P |
 | 5 | correct email and password | P |
+
+Dream log tests
+| # | Test Description | 11/18: P/F |
+| ------------- | ------------- |------------- |
+| 1 | not signed in- should not appear | P |
+| 2 | signed in sam | P |
+| 3 | signed in lorin | P |
+| 4 | Gemini output | P |
+| 5 | Gooey link | F |

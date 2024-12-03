@@ -59,3 +59,25 @@ Week 9
 | 10/29/24  | continue supabase work | OC | 45 |
 | 10/30/24  | continue supabase work  | IC | 45 |
 | 11/1/24  | debugging gemini error | IC | 45 |
+
+Week 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/4/24  | debugging expo errors | IC | 45 |
+| 11/6/24  | debugging expo errors  | IC/OC | 165 |
+| 11/8/24  | debugging expo | IC | 45 |
+
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | debugging expo | IC | 45 |
+| 11/13/24  | expo updated, more debugging| IC | 45 |
+| 11/14/24  | expo updated, more debugging| OC | 90 |
+| 11/15/24  | expo debugging | IC | 45 |
+
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/17/24  | debugging expo | OC | 80 |
+| 11/18/24  | App UI changes, presentation artifacts | IC | 45 |
+| 11/22/24  | app UI & dream log fixes | IC | 45 |

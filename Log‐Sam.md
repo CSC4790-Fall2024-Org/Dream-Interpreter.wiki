@@ -79,5 +79,5 @@ Week 12
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/17/24  | debugging expo | OC | 80 |
-| 11/18/24  | App UI changes, presentation artifacts | IC | 45 |
+| 11/18/24  | App UI changes, presentation artifacts | OC | 90 |
 | 11/22/24  | app UI & dream log fixes | IC | 45 |

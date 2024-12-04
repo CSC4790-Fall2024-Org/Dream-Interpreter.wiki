@@ -63,4 +63,26 @@ Week 9
 | 10/30/24  | Fixing the authentification on supabase work  | IC | 45 |
 | 11/1/24  | Debugging gemini error, implemeting supabase | OC | 45 |
 
+Week 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/4/24  | Debugging expo errors that arose because of the update | IC | 45 |
+| 11/6/24  | Still debugging expo errors  | IC/OC | 165 |
+| 11/8/24  | Still debugging expo | IC | 45 |
+
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | Finalizing debugging expo | IC | 45 |
+| 11/13/24  | Finalizing debugging expo| IC | 45 |
+| 11/14/24  | Working on release 3| OC | 90 |
+| 11/15/24  | Working on release 3: supabase | IC | 45 |
+
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/17/24  | Finalizing for release 3 | OC | 80 |
+| 11/18/24  | Making app UI changes, presentation artifacts | OC | 90 |
+| 11/22/24  | Making app UI & dream log fixes | IC | 45 |
+
 

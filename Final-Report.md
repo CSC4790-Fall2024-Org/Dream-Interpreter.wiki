@@ -28,5 +28,3 @@
 9.2 2053 was very useful for giving us the background in Expo/React Native. This helped us switch to Expo quickly at the start of the semester and we were able to build on our skills as we developed the product. 4480 was helpful in understanding the backend database requirements, we were able to easily create our SQL schema on Supabase which made our backend development more streamlined. 4700 was obviously very useful as this was the first half of our project and helped our team to establish Agile principles and teamwork. Further, we were better able to plan our next steps and gain a better understanding of our timeline and scope due to having worked on the project in 4700 previously.
 
 9.3 Make sure to prioritize requirements engineering- plan ahead, chart out steps, and assign tasks. This will make you more able to stay on track over the semester. Further, aim to start early as often as possible.
-
-10. 

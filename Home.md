@@ -10,7 +10,12 @@
 
 | User story | Status |
 | ---- | ---- |
-|As a general user, I would like to use the app on my phone, so that I can input right when I wake up. | Complete |
+|As a general user, I would like to use the app on my phone, so that I can input right when I wake up. | Completed *Shallow Trench |
+|As a general user, I would like a log feature ( a history feature of 100+ dreams) so that I can view my previous dreams and their interpretations. | Completed *Shallow Trench |
+| As a general user, I would like to create an account so that everything I input is confidential. | Completed *Shallow Trench |
+| As a general user, I want to be able to revise my prompts and iterate so that I can get a more accurate image/interpretation. | Deferred |
+| As a general user I want a graphical analysis of my dreams, so that I can see trends over time. | Removed |
+| As a researcher and a general user, I would like to be able to upload my sleep data(heart rate, quality of sleep etc.) to each dream so that I can better understand how dreams relate to sleep quality. | Removed |
 
 2.2 **Requirements Analysis Artifact**
 

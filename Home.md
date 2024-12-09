@@ -1,12 +1,12 @@
-1. Final Artifact links
+1. **Final Artifact links**
 1.1 [Abstract](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/abstract/Nocturnal-Navigator-Abstract.txt)
 1.2 [Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/Nocturnal%20Navigator%20Poster.jpg)
 1.3 [Lightning Talk](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/NocturnalNavigatorLightningTalk.pptx)
 1.4 [Project Management](https://trello.com/b/uZL7NpOm/team12-dream-interpreter)
 1.5 **Video Link**
 
-2. Requirements
-2.1 **Key User Stories**
+2. **Requirements**
+2.1 Key User Stories
 
 | User story | Status |
 | ---- | ---- |
@@ -17,7 +17,7 @@
 | As a general user I want a graphical analysis of my dreams, so that I can see trends over time. | Removed |
 | As a researcher and a general user, I would like to be able to upload my sleep data(heart rate, quality of sleep etc.) to each dream so that I can better understand how dreams relate to sleep quality. | Removed |
 
-2.2 **Requirements Analysis Artifact**
+2.2 Requirements Analysis Artifact- [Abstract including changes to original project](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Project-Abstract)
 
 3. **Scope Adjustments**
 
@@ -31,7 +31,7 @@
 
 8.
 
-9. Project Retrospective
+9. **Project Retrospective**
 
 9.1 We set our scope well and were able to achieve most of our goals we set out at the beginning of the semester. Our product works as intended and fulfills many key user stories. We learned about how cross-compatibility can be challenging and we have to check more requirements than you would think. We also stayed consistent with our progress. The timeline of the project could be improved: even though we finished everything on time, in the optimal scenario, we would not have as much work left for the last minute. This was due to unexpected technical difficulties that arose due to the Expo update.
 

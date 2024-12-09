@@ -7,9 +7,11 @@
 
 2. Requirements
 2.1 **Key User Stories**
+
 | User story | Status |
 | ---- | ---- |
 |As a general user, I would like to use the app on my phone, so that I can input right when I wake up. | Complete |
+
 2.2 **Requirements Analysis Artifact**
 
 3. **Scope Adjustments**

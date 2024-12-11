@@ -19,17 +19,54 @@
 
 2.2 Requirements Analysis Artifact- [Abstract including changes to original project](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Project-Abstract)
 
-3. **Scope Adjustments**
+3. **Scope Adjustments** Briefly indicate how the scope of your project evolved over the semester. Cover any
+pivots that your project made. Be specific and relate your answer to the requirements. Limit to one
+paragraph max
 
-4. 
+4. **Risks** (from Trello)
 
-5. 
+4.1 A risk be User satisfaction because dream interpretation is highly nuanced and individual-specific, it might be difficult to generate accurate dream representations in video/analysis with consistency. The severity would be high if the software isn't producing good content then users would get bored and leave. To prevent this we could use user feedback and test the accuracy of out outputs to actively improve our application.
 
-6.
+4.2 A risk would be an AI failure because depending on the AI tool we use, there is a possibility that the tool changes or gets shut down making our app dysfunctional or altogether nonfunctional. Offline periods for an AI tool would also lead to offline periods where our software would not be able to run properly. The severity is high because it would make users unlikely to use our application if we cant provide consistency. A strategy would be that we can experiment with multiple AI tools to have backups in place in case the tool we choose fails.
 
-7.
+4.3 Data privacy is another risk because people may use the app as an external journal and they don't want people to know personal information about them. Likelihood is low because there wouldn't be any real incentive to intercept someone's data. However, the severity would be high because consumers would lose trust in our security and ultimately refrain from using the app. To prevent this we could add 2FA and use encryption processes to secure data.
 
-8.
+5. **Design** 
+
+5.1 Provide a one-paragraph narrative to accompany your updated design diagram. 
+
+5.2 Link to your updated design diagram here
+
+6. **Implementation**
+
+6.1 Development Environment- Link to the tech stack wiki entry for your project and the development tools you used. If you have
+more than one repo, be sure to identify the purpose and URL of each one
+
+6.2 New content – Briefly explain any obstacles you encountered during implementation and how you
+resolved them. Several teams already documented these to some degree; if so, link to the wiki
+entry or issue.
+
+6.3 Code Samples
+Link to two or more small code snippets for key aspects of your project. Ones that show how you
+resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
+particular commit. You may also just copy in the code section (be sure to format it using the “triple
+backtick”).
+
+6.4 User Interface
+Link to two or more screenshots for the user interface of your application. 
+
+7. Testing
+7.1 Test Scenarios
+Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).
+7.2 Alpha Test Results
+Link to the alpha test report from your Release 3 artifacts.
+7.3 Known Issues
+List any known issues (bugs) for the application by linking to the issue numbers.
+
+8. Future Plans for the Project
+New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a
+hobby project or possibly an independent study? Do you plan to release it to market? Would you
+permit future Senior Projects students to continue your project?
 
 9. **Project Retrospective**
 

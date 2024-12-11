@@ -24,9 +24,7 @@
 
 2.2 Requirements Analysis Artifact- [Abstract including changes to original project](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Project-Abstract)
 
-3. **Scope Adjustments** Briefly indicate how the scope of your project evolved over the semester. Cover any
-pivots that your project made. Be specific and relate your answer to the requirements. Limit to one
-paragraph max
+3. **Scope Adjustments** The project was originally planned to be the continuation of our web app dream interpreter, but as a mobile app. Additionally, we hoped to create a log feature which could store dreams for a user and allow them to view previous dreams. As such, we would need a backend with account authentication. Transferring the app and debugging took most of our time, which forced us to reduce scope on the user feature. Instead of being fully secure and allowing login from all users, the app allows for only project owners to have an account at this time. This helped us focus on the user experience and leave security for once the features were finalized.
 
 4. **Risks** (from Trello)
 
@@ -38,9 +36,9 @@ paragraph max
 
 5. **Design** 
 
-5.1 Provide a one-paragraph narrative to accompany your updated design diagram. 
+5.1 The design diagram shows the user logging into the app on their phone which is based on an Expo React Native framework. From there, supabase authenticates the user and connects to the Postgres backend to retrieve stored dreams. The Gemini and Gooey pages call to the abstraction layer, which in turn calls on the Gemini and Gooey APIs. Gooey returns a link to an animation, which is immediately stored in supabase's Postgres database. Gemini returns text, which is formatted and shown to the user and stored on the database. GitHub is used for coding and updating the app.
 
-5.2 Link to your updated design diagram here
+5.2 [Design Diagram](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/dev/FinalArtifacts/Screenshot%202024-12-11%20161938.png)
 
 6. **Implementation**
 

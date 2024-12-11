@@ -60,7 +60,7 @@ backtick”).
 6.4 User Interface
 Link to two or more screenshots for the user interface of your application. 
 
-7. Testing
+7. **Testing**
 
 7.1 Test Scenarios
 Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).

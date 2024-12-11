@@ -60,14 +60,12 @@ Link to two or more screenshots for the user interface of your application.
 
 7. **Testing**
 
-7.1 Test Scenarios
-Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).
+7.1 [Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Test-Cases)
 
-7.2 Alpha Test Results
-Link to the alpha test report from your Release 3 artifacts.
 
-7.3 Known Issues
-List any known issues (bugs) for the application by linking to the issue numbers.
+7.2 [Alpha Testing](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Alpha-Testing)
+
+7.3 [Known Issues](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/issues)
 
 8. Future Plans for the Project
 New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a

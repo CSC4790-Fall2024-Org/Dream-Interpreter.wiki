@@ -62,8 +62,8 @@ Despite these challenges, each step made the app stronger, and we documented our
 import AsyncStorage from '@react-native-async-storage/async-storage'
 import { createClient } from '@supabase/supabase-js'
 
-const supabaseUrl = 'https://zxqxxhnrngrlanrrcfvk.supabase.co';
-const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cXh4aG5ybmdybGFucnJjZnZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Mjk4NzMzNTksImV4cCI6MjA0NTQ0OTM1OX0.ToSvWc_Zp5N-Ab4Q9ZD08dnsUsLOe00-7Hh6OfGuNzY';
+const supabaseUrl = 'URL';
+const supabaseAnonKey = 'KEY';
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
     auth: {
@@ -75,6 +75,70 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
   })
 ```
 2. [Supabase Backend Setup](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/supabase/supabase.ts)
+
+3. Abstraction Layer:
+```
+import { model } from "./gemini-api";
+import { generateAnimationLink } from './gooey-api'; 
+import { supabase } from "../supabase/supabase";
+
+export const textModel = async (prompt) => {
+  const textModel = model;
+
+  try {
+    const result = await textModel.generateContent(prompt);
+    return await result.response.text(); 
+  } catch (error) {
+    console.error('Error generating Gemini content:', error);
+    throw error;
+  }
+};
+
+export function generateVideo(dreamInput) {
+  try {
+    return generateAnimationLink(dreamInput);
+  } catch (error) {
+    console.error('Error generating Gooey animation:', error);
+    throw error;
+  }
+};
+
+export async function insertDream({
+  username,
+  time,
+  date,
+  input,
+  output,
+  theme = null,
+  rating = null,
+}) {
+  try {
+    const { data, error } = await supabase.from("Dream").insert([
+      {
+        username,
+        time,
+        date,
+        input,
+        output,
+        theme,
+        rating,
+      },
+    ]);
+
+    if (error) {
+      console.error("Error inserting into Dream table:", error);
+      return { success: false, error };
+    }
+
+    console.log("Dream log successfully inserted:", data);
+    return { success: true, data };
+  } catch (err) {
+    console.error("Unexpected error during Dream log insertion:", err);
+    return { success: false, error: err };
+  }
+}
+```
+4. User [Account](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/app/Account.tsx) and [Authentication](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/app/Auth.tsx)
 
 6.4 User Interface
 Link to two or more screenshots for the user interface of your application. 

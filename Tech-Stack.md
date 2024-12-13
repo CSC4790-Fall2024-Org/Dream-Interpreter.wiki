@@ -28,29 +28,21 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
   - Powers dynamic and engaging Gooey animations that enhance the app's visual appeal.  
   - Integrates smoothly with user interactions for an immersive experience.
 
-- **Gemini API**  
+- **Gemini API:** [[Gemini AI Api](https://ai.google.dev/)]
   - Facilitates advanced natural language processing and content generation, enabling personalized and meaningful dream interpretations.
 
 ### **Development Tools**
 - **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)]
   - The primary code editor used for project development, enhanced with plugins for React Native, ESLint, and Prettier.
 
-- **Development Platform:** [[Expo](https://expo.dev/)](https://expo.dev/)  
+- **Development Platform:** [[Expo](https://expo.dev/)]
   - Simplifies development, testing, and deployment of React Native applications with built-in tools for debugging and previewing.
 
-- **Version Control:** [[Git](https://git-scm.com/)](https://git-scm.com/) and [[GitHub](https://github.com/)](https://github.com/)  
+- **Version Control:** [[Git](https://git-scm.com/)] and [[GitHub](https://github.com/)]  
   - Used for source code management, collaboration, and version control.
 
-- **Package Management:** [[npm](https://www.npmjs.com/)](https://www.npmjs.com/) and [[yarn](https://yarnpkg.com/)](https://yarnpkg.com/)  
+- **Package Management:** [[npm](https://www.npmjs.com/)] and [[yarn](https://yarnpkg.com/)]
   - Handles project dependencies and scripts efficiently.
-
----
-
-### **Design and Prototyping**
-- **Figma**  
-  - Used for designing the UI and creating interactive prototypes of the app’s user interface.
-
----
 
 ### **Testing and Debugging**
 - **Expo Go**  
@@ -59,12 +51,8 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
 - **React Native Debugger**  
   - For debugging React Native code and monitoring state.
 
----
-
 ### **Additional Tools**
 - **Markdown Documentation Tools:**  
   - Used for maintaining project documentation, including READMEs and wikis.
-
----
 
 This comprehensive tech stack, bolstered by the integration of the Gooey and Gemini APIs, ensures that the Nocturnal Navigator Dream Interpreter is not only visually appealing but also functionally advanced, offering users an unparalleled dream analysis experience.

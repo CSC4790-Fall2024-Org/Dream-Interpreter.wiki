@@ -44,8 +44,7 @@
 
 6.1 [Tech Stack](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Tech-Stack)
 
-6.2 Obstacles & Solutions
-During the development of the Nocturnal Navigator Dream Interpreter, we faced several challenges that required careful planning and problem-solving to create a smooth and reliable app.
+6.2 During the development of the Nocturnal Navigator Dream Interpreter, we faced several challenges that required careful planning and problem-solving to create a smooth and reliable app.
 
 One of the first challenges was transitioning the app from its original prototype, built with Streamlit in Python, to a mobile-friendly version using Expo and React Native. This required completely rethinking the app’s structure, adapting features for mobile, and setting up a development environment with tools like Expo. While this was a big shift, it allowed us to create a cross-platform app with a much better user experience.
 

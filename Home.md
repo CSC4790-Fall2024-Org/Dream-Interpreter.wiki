@@ -38,7 +38,7 @@
 
 5.1 The design diagram shows the user logging into the app on their phone which is based on an Expo React Native framework. From there, supabase authenticates the user and connects to the Postgres backend to retrieve stored dreams. The Gemini and Gooey pages call to the abstraction layer, which in turn calls on the Gemini and Gooey APIs. Gooey returns a link to an animation, which is immediately stored in supabase's Postgres database. Gemini returns text, which is formatted and shown to the user and stored on the database. GitHub is used for coding and updating the app.
 
-5.2 [Design Diagram](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/dev/FinalArtifacts/Screenshot%202024-12-11%20161938.png)
+5.2 [Design Diagram](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/Screenshot%202024-12-11%20161938.png)
 
 6. **Implementation**
 

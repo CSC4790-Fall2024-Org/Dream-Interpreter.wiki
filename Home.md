@@ -145,6 +145,7 @@ export async function insertDream({
 2. [Textual Interpretation](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1728.PNG)
 3. [Dream Log](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1729.PNG)
 4. [All Pages](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1730.PNG)
+Here are some main pages from our UI. 
 
 7. **Testing**
 

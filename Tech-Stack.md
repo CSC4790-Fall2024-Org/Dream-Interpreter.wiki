@@ -3,18 +3,18 @@
 The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack and a suite of development tools designed to ensure a robust, cross-platform, and user-friendly application. Below is an overview of the technologies and tools used during the development process:
 
 ### **Frontend Development**
-- **Framework:** [[React Native](https://reactnative.dev/)](https://reactnative.dev/)  
+- **Framework:** [[React Native](https://reactnative.dev/)]
   - Used for building a cross-platform mobile application (iOS and Android) with a shared codebase.  
   - Ensures seamless integration with Expo and a native-like user experience.
   
-- **Navigation:** [[Expo Router](https://expo.github.io/router/)](https://expo.github.io/router/)  
+- **Navigation:** [[Expo Router](https://expo.github.io/router/)]
   - Facilitates declarative navigation using file-based routing within the app.
 
 - **State Management:** React's Context API  
   - Manages global state for handling user sessions and preferences.
 
 ### **Backend Services**
-- **Database:** [[Supabase](https://supabase.com/)](https://supabase.com/)  
+- **Database:** [[Supabase](https://supabase.com/)]
   - Efficiently handles on-device database operations, ensuring offline support and fast local queries.
   - Manages database operations and real-time sync between the app and backend.
 

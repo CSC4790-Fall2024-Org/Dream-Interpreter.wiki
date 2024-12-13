@@ -22,7 +22,7 @@
 | As a general user I want a graphical analysis of my dreams, so that I can see trends over time. | Removed |
 | As a researcher and a general user, I would like to be able to upload my sleep data(heart rate, quality of sleep etc.) to each dream so that I can better understand how dreams relate to sleep quality. | Removed |
 
-2.2 Requirements Analysis Artifact- [Abstract including changes to original project](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Project-Abstract)
+2.2 [Project Abstract including changes to original project](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Project-Abstract)
 
 3. **Scope Adjustments** The project was originally planned to be the continuation of our web app dream interpreter, but as a mobile app. Additionally, we hoped to create a log feature which could store dreams for a user and allow them to view previous dreams. As such, we would need a backend with account authentication. Transferring the app and debugging took most of our time, which forced us to reduce scope on the user feature. Instead of being fully secure and allowing login from all users, the app allows for only project owners to have an account at this time. This helped us focus on the user experience and leave security for once the features were finalized.
 
@@ -152,9 +152,9 @@ Link to two or more screenshots for the user interface of your application.
 7.3 [Known Issues](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/issues)
 
 8. Future Plans for the Project
-New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a
-hobby project or possibly an independent study? Do you plan to release it to market? Would you
-permit future Senior Projects students to continue your project?
+### **Future Plans for the Project**
+
+Looking ahead, we envision expanding the Nocturnal Navigator Dream Interpreter to make it even more advanced and user-friendly. Potential advancements include integrating more sophisticated natural language processing features, such as advanced sentiment analysis or thematic clustering for dreams, and enhancing the UI/UX with additional customization options for dream logs. We also aim to implement robust data visualization tools that allow users to track patterns in their dreams over time. Our ultimate goal is to release the app on the App Store and Google Play, making it accessible to a broader audience. This will involve setting up app distribution workflows, ensuring compliance with app store guidelines, and potentially monetizing the app through premium features or in-app purchases. Since we plan to continue developing this project independently, we would rather keep this project to only us but encourage other seniors to get inspired.
 
 9. **Project Retrospective**
 

@@ -5,42 +5,34 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
 ---
 
 ### **Frontend Development**
-- **Framework:** [[React Native](https://reactnative.dev/)](https://reactnative.dev/)  
+- **Framework:** [[React Native](https://reactnative.dev/)]
   - Used for building a cross-platform mobile application (iOS and Android) with a shared codebase.  
   - Ensures seamless integration with Expo and a native-like user experience.
   
-- **Navigation:** [[Expo Router](https://expo.github.io/router/)](https://expo.github.io/router/)  
+- **Navigation:** [[Expo Router](https://expo.github.io/router/)]
   - Facilitates declarative navigation using file-based routing within the app.
 
 - **State Management:** React's Context API  
   - Manages global state for handling user sessions and preferences.
 
----
-
 ### **Backend Services**
-- **Database:** [[WatermelonDB](https://nozbe.github.io/WatermelonDB/)](https://nozbe.github.io/WatermelonDB/)  
+- **Database:** [[Supabase](https://supabase.com/)]
   - Efficiently handles on-device database operations, ensuring offline support and fast local queries.
-
-- **Authentication:** [[Supabase Auth](https://supabase.com/docs/guides/auth)](https://supabase.com/docs/guides/auth)  
-  - Provides secure user authentication for account creation, login, and session management.
-
-- **Backend-as-a-Service (BaaS):** [[Supabase](https://supabase.com/)](https://supabase.com/)  
   - Manages database operations and real-time sync between the app and backend.
 
----
+- **Authentication:** [[Supabase Auth](https://supabase.com/docs/guides/auth)]
+  - Provides secure user authentication for account creation, login, and session management.
 
 ### **Integrated APIs**
-- **Gooey API**  
+- **Gooey API:** [[Gooey AI](https://gooey.ai/)]
   - Powers dynamic and engaging Gooey animations that enhance the app's visual appeal.  
   - Integrates smoothly with user interactions for an immersive experience.
 
 - **Gemini API**  
   - Facilitates advanced natural language processing and content generation, enabling personalized and meaningful dream interpretations.
 
----
-
 ### **Development Tools**
-- **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)](https://code.visualstudio.com/)  
+- **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)]
   - The primary code editor used for project development, enhanced with plugins for React Native, ESLint, and Prettier.
 
 - **Development Platform:** [[Expo](https://expo.dev/)](https://expo.dev/)  

@@ -1,8 +1,6 @@
-Tech Stack and Development Tools for Nocturnal Navigator Dream Interpreter
+**Tech Stack and Development Tools for Nocturnal Navigator Dream Interpreter**
 
 The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack and a suite of development tools designed to ensure a robust, cross-platform, and user-friendly application. Below is an overview of the technologies and tools used during the development process:
-
----
 
 ### **Frontend Development**
 - **Framework:** [[React Native](https://reactnative.dev/)](https://reactnative.dev/)  
@@ -14,8 +12,6 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
 
 - **State Management:** React's Context API  
   - Manages global state for handling user sessions and preferences.
-
----
 
 ### **Backend Services**
 - **Database:** [[WatermelonDB](https://nozbe.github.io/WatermelonDB/)](https://nozbe.github.io/WatermelonDB/)  

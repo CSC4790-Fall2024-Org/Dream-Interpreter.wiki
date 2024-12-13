@@ -57,10 +57,22 @@ Lastly, setting up Supabase Auth for user authentication came with its own chall
 Despite these challenges, each step made the app stronger, and we documented our solutions to help guide future improvements. This journey has equipped the app with a solid foundation for further development and user success.
 
 6.3 Code Samples
-Link to two or more small code snippets for key aspects of your project. Ones that show how you
-resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
-particular commit. You may also just copy in the code section (be sure to format it using the “triple
-backtick”).
+```
+import AsyncStorage from '@react-native-async-storage/async-storage'
+import { createClient } from '@supabase/supabase-js'
+
+const supabaseUrl = 'https://zxqxxhnrngrlanrrcfvk.supabase.co';
+const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp4cXh4aG5ybmdybGFucnJjZnZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Mjk4NzMzNTksImV4cCI6MjA0NTQ0OTM1OX0.ToSvWc_Zp5N-Ab4Q9ZD08dnsUsLOe00-7Hh6OfGuNzY';
+
+export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
+    auth: {
+      storage: AsyncStorage,
+      autoRefreshToken: true,
+      persistSession: true,
+      detectSessionInUrl: false,
+    },
+  })
+```
 
 6.4 User Interface
 Link to two or more screenshots for the user interface of your application. 

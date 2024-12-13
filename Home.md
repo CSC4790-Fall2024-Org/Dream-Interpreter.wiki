@@ -45,15 +45,10 @@
 6.1 [Tech Stack](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Tech-Stack)
 
 6.2 During the development of the Nocturnal Navigator Dream Interpreter, we faced several challenges that required careful planning and problem-solving to create a smooth and reliable app.
-
 One of the first challenges was transitioning the app from its original prototype, built with Streamlit in Python, to a mobile-friendly version using Expo and React Native. This required completely rethinking the app’s structure, adapting features for mobile, and setting up a development environment with tools like Expo. While this was a big shift, it allowed us to create a cross-platform app with a much better user experience.
-
 Another challenge was finding the right database for the backend. We needed a solution that supported user authentication, real-time syncing, and offline functionality. After exploring options, we chose Supabase. Setting it up and integrating it with the app took some work, especially ensuring that user data synced correctly and securely, even when users were offline. Through trial and error and referencing Supabase’s documentation, we successfully implemented a reliable system.
-
 We also ran into issues related to using Expo Go for development and testing. While Expo made it easy to preview the app during development, its frequent updates and occasional bugs sometimes caused unexpected issues. To handle this, we kept our dependencies up-to-date, tested the app thoroughly after each Expo update, and implemented workarounds to ensure the app remained stable.
-
 Lastly, setting up Supabase Auth for user authentication came with its own challenges. We had to handle social logins, session management, and error handling to make sure users could log in and use the app without interruptions. Updating the Supabase SDK and refining our login workflows helped solve these issues.
-
 Despite these challenges, each step made the app stronger, and we documented our solutions to help guide future improvements. This journey has equipped the app with a solid foundation for further development and user success.
 
 6.3 Code Samples

@@ -141,10 +141,10 @@ export async function insertDream({
 4. User [Account](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/app/Account.tsx) and [Authentication](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/app/Auth.tsx)
 
 6.4 User Interface
-6.4.1. [Home Page](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1727.PNG)
-6.4.2. [Textual Interpretation](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1728.PNG)
-6.4.3. [Dream Log](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1729.PNG)
-6.4.4. [All Pages](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1730.PNG)
+1. [Home Page](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1727.PNG)
+2. [Textual Interpretation](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1728.PNG)
+3. [Dream Log](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1729.PNG)
+4. [All Pages](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/FinalArtifacts/IMG_1730.PNG)
 
 7. **Testing**
 

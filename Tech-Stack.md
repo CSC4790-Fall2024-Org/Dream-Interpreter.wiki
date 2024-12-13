@@ -18,20 +18,20 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
   - Efficiently handles on-device database operations, ensuring offline support and fast local queries.
   - Manages database operations and real-time sync between the app and backend.
 
-- **Authentication:** [[Supabase Auth](https://supabase.com/docs/guides/auth)](https://supabase.com/docs/guides/auth)  
+- **Authentication:** [[Supabase Auth](https://supabase.com/docs/guides/auth)] 
   - Provides secure user authentication for account creation, login, and session management.
 
 ### **Development Tools**
-- **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)](https://code.visualstudio.com/)  
+- **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)] 
   - The primary code editor used for project development.
 
-- **Development Platform:** [[Expo](https://expo.dev/)](https://expo.dev/)  
+- **Development Platform:** [[Expo](https://expo.dev/)]
   - Simplifies development, testing, and deployment of React Native applications with built-in tools for debugging and previewing.
 
-- **Version Control:** [[Git](https://git-scm.com/)](https://git-scm.com/) and [[GitHub](https://github.com/)](https://github.com/)  
+- **Version Control:** [[Git](https://git-scm.com/)] and [[GitHub](https://github.com/)] 
   - Used for source code management, collaboration, and version control.
 
-- **Package Management:** [[npm](https://www.npmjs.com/)](https://www.npmjs.com/) and [[yarn](https://yarnpkg.com/)](https://yarnpkg.com/)  
+- **Package Management:** [[npm](https://www.npmjs.com/)] and [[yarn](https://yarnpkg.com/)]
   - Handles project dependencies and scripts efficiently.
 
 ### **Testing and Debugging**

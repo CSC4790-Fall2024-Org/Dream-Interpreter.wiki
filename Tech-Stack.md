@@ -14,20 +14,16 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
   - Manages global state for handling user sessions and preferences.
 
 ### **Backend Services**
-- **Database:** [[WatermelonDB](https://nozbe.github.io/WatermelonDB/)](https://nozbe.github.io/WatermelonDB/)  
+- **Database:** [[Supabase](https://supabase.com/)](https://supabase.com/)  
   - Efficiently handles on-device database operations, ensuring offline support and fast local queries.
+  - Manages database operations and real-time sync between the app and backend.
 
 - **Authentication:** [[Supabase Auth](https://supabase.com/docs/guides/auth)](https://supabase.com/docs/guides/auth)  
   - Provides secure user authentication for account creation, login, and session management.
 
-- **Backend-as-a-Service (BaaS):** [[Supabase](https://supabase.com/)](https://supabase.com/)  
-  - Manages database operations and real-time sync between the app and backend.
-
----
-
 ### **Development Tools**
 - **Integrated Development Environment (IDE):** [[Visual Studio Code (VS Code)](https://code.visualstudio.com/)](https://code.visualstudio.com/)  
-  - The primary code editor used for project development, enhanced with plugins for React Native, ESLint, and Prettier.
+  - The primary code editor used for project development.
 
 - **Development Platform:** [[Expo](https://expo.dev/)](https://expo.dev/)  
   - Simplifies development, testing, and deployment of React Native applications with built-in tools for debugging and previewing.
@@ -38,14 +34,6 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
 - **Package Management:** [[npm](https://www.npmjs.com/)](https://www.npmjs.com/) and [[yarn](https://yarnpkg.com/)](https://yarnpkg.com/)  
   - Handles project dependencies and scripts efficiently.
 
----
-
-### **Design and Prototyping**
-- **Figma**  
-  - Used for designing the UI and creating interactive prototypes of the app’s user interface.
-
----
-
 ### **Testing and Debugging**
 - **Expo Go**  
   - Allows live testing of the application during development.  
@@ -53,15 +41,5 @@ The Nocturnal Navigator Dream Interpreter project utilizes a modern tech stack a
 - **React Native Debugger**  
   - For debugging React Native code and monitoring state.
 
----
-
-### **Additional Tools**
-- **AMR-to-Text NLP Models:**  
-  - Leveraged for integrating advanced natural language processing in the dream interpretation features.
-
-- **Markdown Documentation Tools:**  
-  - Used for maintaining project documentation, including READMEs and wikis.
-
----
 
 This tech stack ensures that the Nocturnal Navigator Dream Interpreter is a performant, user-friendly, and reliable application capable of meeting the diverse needs of dream analysis enthusiasts.

@@ -74,7 +74,7 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
     },
   })
 ```
-2. [Supabase Backend Setup](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/supabase/supabase.ts)
+2. [Supabase Backend Setup](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/blob/main/ReactNative/dream-app/supabase/migrations/20241117204240_user_management_starter.sql)
 
 3. Abstraction Layer:
 ```

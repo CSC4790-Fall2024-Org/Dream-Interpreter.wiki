@@ -152,7 +152,6 @@ Link to two or more screenshots for the user interface of your application.
 7.3 [Known Issues](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/issues)
 
 8. Future Plans for the Project
-### **Future Plans for the Project**
 
 Looking ahead, we envision expanding the Nocturnal Navigator Dream Interpreter to make it even more advanced and user-friendly. Potential advancements include integrating more sophisticated natural language processing features, such as advanced sentiment analysis or thematic clustering for dreams, and enhancing the UI/UX with additional customization options for dream logs. We also aim to implement robust data visualization tools that allow users to track patterns in their dreams over time. Our ultimate goal is to release the app on the App Store and Google Play, making it accessible to a broader audience. This will involve setting up app distribution workflows, ensuring compliance with app store guidelines, and potentially monetizing the app through premium features or in-app purchases. Since we plan to continue developing this project independently, we would rather keep this project to only us but encourage other seniors to get inspired.
 

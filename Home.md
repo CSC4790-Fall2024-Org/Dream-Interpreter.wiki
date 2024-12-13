@@ -42,8 +42,7 @@
 
 6. **Implementation**
 
-6.1 Development Environment- Link to the tech stack wiki entry for your project and the development tools you used. If you have
-more than one repo, be sure to identify the purpose and URL of each one
+6.1 Development Environment- [[Tech Stack](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Tech-Stack)]
 
 6.2 New content – Briefly explain any obstacles you encountered during implementation and how you
 resolved them. Several teams already documented these to some degree; if so, link to the wiki
@@ -61,7 +60,6 @@ Link to two or more screenshots for the user interface of your application.
 7. **Testing**
 
 7.1 [Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Test-Cases)
-
 
 7.2 [Alpha Testing](https://github.com/CSC4790-Fall2024-Org/Dream-Interpreter/wiki/Alpha-Testing)
 
